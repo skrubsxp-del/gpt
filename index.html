@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shuffle Player</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Shuffle Player</h1>
+        <p>Drop MP3/WAV files to build one huge shuffled playlist.</p>
+      </header>
+
+      <section class="drop-zone" id="drop-zone">
+        <div class="drop-message">
+          <span>Drop files here</span>
+          <span class="muted">or</span>
+          <label class="file-button">
+            Choose files
+            <input id="file-input" type="file" accept="audio/mpeg,audio/wav" multiple />
+          </label>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button id="prev-btn" aria-label="Previous track">⏮</button>
+        <button id="play-btn" aria-label="Play or pause">▶</button>
+        <button id="next-btn" aria-label="Next track">⏭</button>
+        <button id="shuffle-btn" aria-label="Reshuffle playlist">🔀 Shuffle again</button>
+      </section>
+
+      <section class="now-playing">
+        <h2>Now playing</h2>
+        <p id="now-playing">Drop some audio to start.</p>
+      </section>
+
+      <section class="playlist">
+        <h2>Playlist</h2>
+        <ol id="playlist"></ol>
+      </section>
+
+      <audio id="audio" preload="metadata"></audio>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
